@@ -1,0 +1,16 @@
+general:
+  weekday: Monday
+  time: "11:00"
+  negotiation_lead_minutes: 10
+  batch_spacing_minutes: 2
+
+environment:
+  num_classrooms: 6
+  attendance: [80, 60, 120, 40, 95, 30]
+  bottleneck_capacity_per_minute: 50
+  monitor_broadcast_interval_sec: 30
+  max_allowed_violation_count: 3
+
+simulation:
+  episodes_to_run: 3
+  random_seed: 42
